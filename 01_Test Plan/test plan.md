@@ -31,7 +31,6 @@ Verify that the main user flows of the Sauce Demo e-commerce site (https://www.s
 | TS03 | Verify add and remove items in cart | Cart |
 | TS04 | Verify checkout flow | Checkout |
 | TS05 | Verify menu and logout | Navigation |
-| TS06 | Verify behavior of special user accounts | Cross-feature |
 
 ## 4. Test Approach
 
